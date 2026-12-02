@@ -1,0 +1,14 @@
+{
+  "name": "sistema-barbearia",
+  "version": "1.0.0",
+  "description": "Sistema de agendamento para a recepção de barbearias",
+  "scripts": {
+    "api": "node backend/server.js",
+    "front": "node frontend/servidor-front.js",
+    "seed": "node backend/seed.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^4.22.3"
+  }
+}
