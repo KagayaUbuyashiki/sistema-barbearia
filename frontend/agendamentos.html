@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Agendamentos</title>
+  <link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+  <aside id="menu"></aside>
+
+  <main>
+    <h1>Agendamentos</h1>
+
+    <div class="caixa">
+      <h3>Novo agendamento</h3>
+
+      <label for="busca-cliente">1. Cliente (nome ou telefone)</label>
+      <input id="busca-cliente" placeholder="Digite parte do nome ou telefone..." autocomplete="off">
+      <div id="resultado-busca" class="resultado-busca"></div>
+      <div id="cliente-escolhido"></div>
+
+      <div id="cadastro-rapido" style="display: none">
+        <p class="vazio">Cliente novo? Cadastre aqui mesmo:</p>
+        <div class="linha">
+          <div><input id="novo-nome" placeholder="Nome" maxlength="80"></div>
+          <div><input id="novo-telefone" placeholder="Telefone com DDD" maxlength="20"></div>
+        </div>
+        <button type="button" id="botao-cadastro-rapido" class="botao-verde">Cadastrar e usar este cliente</button>
+      </div>
+
+      <div class="linha">
+        <div>
+          <label for="servico">2. Serviço</label>
+          <select id="servico"></select>
+        </div>
+        <div>
+          <label for="profissional">3. Profissional</label>
+          <select id="profissional"></select>
+        </div>
+        <div>
+          <label for="data">4. Data</label>
+          <input id="data" type="date">
+        </div>
+      </div>
+
+      <label>5. Horário livre</label>
+      <div id="horarios" class="horarios"><p class="vazio">Escolha serviço, profissional e data.</p></div>
+
+      <label for="observacao">Observação (opcional)</label>
+      <input id="observacao" maxlength="200">
+
+      <button type="button" id="botao-confirmar" class="botao-verde" disabled>Confirmar agendamento</button>
+    </div>
+
+    <div class="caixa">
+      <h3>Agenda do dia</h3>
+      <div class="linha">
+        <div>
+          <label for="filtro-data">Data</label>
+          <input id="filtro-data" type="date">
+        </div>
+        <div>
+          <label for="filtro-status">Situação</label>
+          <select id="filtro-status">
+            <option value="">Todas</option>
+            <option value="agendado">Agendado</option>
+            <option value="concluido">Concluído</option>
+            <option value="cancelado">Cancelado</option>
+            <option value="faltou">Cliente faltou</option>
+          </select>
+        </div>
+      </div>
+      <br>
+      <div id="lista-agendamentos" class="lista-cartoes"></div>
+    </div>
+  </main>
+
+  <script src="js/api.js"></script>
+  <script src="js/utils.js"></script>
+  <script src="js/menu.js"></script>
+  <script src="js/agendamentos.js"></script>
+</body>
+</html>

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Dashboard</title>
+  <link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+  <aside id="menu"></aside>
+
+  <main>
+    <h1>Agendamentos em aberto</h1>
+    <a href="agendamentos.html"><button>+ Novo agendamento</button></a>
+
+    <div class="contadores" style="margin-top: 16px">
+      <div class="contador contador-alerta"><strong id="total-atrasados">-</strong>Precisam ser finalizados</div>
+      <div class="contador"><strong id="total-hoje">-</strong>Ainda hoje</div>
+      <div class="contador"><strong id="total-proximos">-</strong>Próximos dias</div>
+    </div>
+
+    <h2 class="titulo-alerta">⚠ Já passaram do horário e ninguém finalizou</h2>
+    <div id="lista-atrasados" class="lista-cartoes"></div>
+
+    <h2>Ainda hoje</h2>
+    <div id="lista-hoje" class="lista-cartoes"></div>
+
+    <h2>Próximos dias</h2>
+    <div id="lista-proximos" class="lista-cartoes"></div>
+
+    <p class="vazio" id="ultima-atualizacao"></p>
+  </main>
+
+  <script src="js/api.js"></script>
+  <script src="js/utils.js"></script>
+  <script src="js/menu.js"></script>
+  <script src="js/dashboard.js"></script>
+</body>
+</html>
