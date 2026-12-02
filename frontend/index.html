@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Escolher barbearia</title>
+  <link rel="stylesheet" href="css/estilo.css">
+</head>
+<body class="pagina-inicial">
+  <h1>Em qual barbearia você vai trabalhar agora?</h1>
+
+  <div id="lista-empresas" class="lista-empresas">
+    <p class="vazio">Carregando...</p>
+  </div>
+
+  <div class="caixa" style="max-width: 500px">
+    <h3>Cadastrar nova barbearia</h3>
+    <form id="form-empresa">
+      <label for="nome">Nome</label>
+      <input id="nome" maxlength="80" required>
+
+      <label for="endereco">Endereço</label>
+      <input id="endereco" maxlength="120">
+
+      <label for="cor">Cor de identificação</label>
+      <input id="cor" type="color" value="#7c3aed">
+
+      <button type="submit">Cadastrar</button>
+    </form>
+  </div>
+
+  <script src="js/api.js"></script>
+  <script src="js/utils.js"></script>
+  <script src="js/index.js"></script>
+</body>
+</html>

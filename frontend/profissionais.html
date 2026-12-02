@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Profissionais</title>
+  <link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+  <aside id="menu"></aside>
+
+  <main>
+    <h1>Profissionais</h1>
+
+    <div class="caixa">
+      <h3 id="titulo-form">Cadastrar profissional</h3>
+      <form id="form-profissional">
+        <input type="hidden" id="profissional-id">
+
+        <div class="linha">
+          <div>
+            <label for="nome">Nome</label>
+            <input id="nome" maxlength="80" required>
+          </div>
+          <div>
+            <label for="telefone">Telefone</label>
+            <input id="telefone" maxlength="20">
+          </div>
+        </div>
+
+        <button type="submit">Salvar</button>
+        <button type="button" id="botao-cancelar-edicao" class="botao-claro" style="display: none">Cancelar edição</button>
+      </form>
+    </div>
+
+    <div class="caixa">
+      <p class="vazio">Profissional que saiu da barbearia é inativado, não apagado. Assim o histórico de atendimentos continua.</p>
+      <table>
+        <thead>
+          <tr><th>Nome</th><th>Telefone</th><th>Situação</th><th></th></tr>
+        </thead>
+        <tbody id="tabela-profissionais"></tbody>
+      </table>
+    </div>
+  </main>
+
+  <script src="js/api.js"></script>
+  <script src="js/utils.js"></script>
+  <script src="js/menu.js"></script>
+  <script src="js/profissionais.js"></script>
+</body>
+</html>

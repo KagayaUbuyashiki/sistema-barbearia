@@ -1,0 +1,302 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f3f4f6;
+  color: #111827;
+  display: flex;
+  min-height: 100vh;
+}
+
+#menu {
+  width: 220px;
+  background: #111827;
+  color: white;
+  display: flex;
+  flex-direction: column;
+}
+
+.menu-empresa {
+  padding: 16px;
+}
+
+.menu-empresa small {
+  display: block;
+  opacity: 0.8;
+}
+
+.menu-empresa strong {
+  font-size: 18px;
+}
+
+#menu nav {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+#menu nav a {
+  color: #d1d5db;
+  padding: 12px 16px;
+  text-decoration: none;
+}
+
+#menu nav a:hover,
+#menu nav a.ativo {
+  background: #374151;
+  color: white;
+}
+
+.botao-trocar {
+  margin: 16px;
+  background: transparent;
+  border: 1px solid #9ca3af;
+  color: white;
+}
+
+main {
+  flex: 1;
+  padding: 24px;
+  max-width: 1100px;
+}
+
+h1 {
+  margin-top: 0;
+}
+
+.caixa {
+  background: white;
+  border-radius: 8px;
+  padding: 16px;
+  margin-bottom: 20px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+label {
+  display: block;
+  font-weight: bold;
+  margin-top: 10px;
+  margin-bottom: 4px;
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  padding: 10px;
+  font-size: 16px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+}
+
+.linha {
+  display: flex;
+  gap: 12px;
+}
+
+.linha > div {
+  flex: 1;
+}
+
+button {
+  padding: 10px 16px;
+  font-size: 15px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  background: #1f2937;
+  color: white;
+  margin-top: 10px;
+}
+
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.botao-verde { background: #15803d; }
+.botao-amarelo { background: #ca8a04; }
+.botao-vermelho { background: #b91c1c; }
+.botao-claro { background: #e5e7eb; color: #111827; }
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  text-align: left;
+  padding: 10px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.inativo {
+  color: #9ca3af;
+}
+
+.lista-cartoes {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 12px;
+}
+
+.cartao {
+  background: white;
+  border-left: 6px solid #1f2937;
+  border-radius: 6px;
+  padding: 12px;
+  line-height: 1.6;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.cartao-atrasado {
+  border-left-color: #b91c1c;
+  background: #fef2f2;
+}
+
+.cartao-hora {
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.cartao-botoes button {
+  margin-right: 6px;
+  padding: 6px 10px;
+}
+
+.status {
+  display: inline-block;
+  font-size: 13px;
+  padding: 2px 8px;
+  border-radius: 10px;
+  background: #e5e7eb;
+}
+
+.status-concluido { background: #dcfce7; }
+.status-cancelado { background: #fee2e2; }
+.status-faltou { background: #fef9c3; }
+
+.contadores {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.contador {
+  flex: 1;
+  background: white;
+  border-radius: 8px;
+  padding: 16px;
+  text-align: center;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.contador strong {
+  display: block;
+  font-size: 32px;
+}
+
+.contador-alerta strong {
+  color: #b91c1c;
+}
+
+.titulo-alerta {
+  color: #b91c1c;
+}
+
+.pagina-inicial {
+  display: block;
+  padding: 40px;
+}
+
+.lista-empresas {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 16px;
+  margin-bottom: 30px;
+}
+
+.botao-empresa {
+  padding: 30px 20px;
+  font-size: 20px;
+  text-align: left;
+  margin: 0;
+}
+
+.botao-empresa small {
+  display: block;
+  font-size: 14px;
+  opacity: 0.85;
+  margin-top: 6px;
+}
+
+.horarios {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.horarios button {
+  background: #e5e7eb;
+  color: #111827;
+  margin: 0;
+}
+
+.horarios button.escolhido {
+  background: #15803d;
+  color: white;
+}
+
+.resultado-busca {
+  border: 1px solid #e5e7eb;
+  border-radius: 6px;
+  max-height: 200px;
+  overflow-y: auto;
+}
+
+.resultado-busca div {
+  padding: 8px 10px;
+  cursor: pointer;
+}
+
+.resultado-busca div:hover {
+  background: #f3f4f6;
+}
+
+.cliente-escolhido {
+  background: #dcfce7;
+  padding: 10px;
+  border-radius: 6px;
+  margin-top: 8px;
+}
+
+.horarios-do-cliente {
+  margin-top: 8px;
+  padding: 8px 10px;
+  background: #fef9c3;
+  border-radius: 6px;
+}
+
+.vazio {
+  color: #6b7280;
+  font-style: italic;
+}
+
+.aviso {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  padding: 14px 20px;
+  border-radius: 6px;
+  color: white;
+  font-size: 16px;
+  max-width: 400px;
+  z-index: 10;
+}
+
+.aviso-sucesso { background: #15803d; }
+.aviso-erro { background: #b91c1c; }
